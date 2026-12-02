@@ -1,102 +1,38 @@
-# LandingSillones - Tienda de Muebles de Diseño
+# 🛋️ Vexo Studio — Landing de sillones
 
-## 🏠 Acerca del Proyecto
+Es la landing de una marca de sillones de diseño. Muestra los modelos destacados con precio y materiales, las colecciones, y una sección para ver los sillones en distintos ambientes y colores. Tiene muchas animaciones suaves y efecto parallax al hacer scroll.
 
-LandingSillones es una elegante landing page para una tienda de muebles de diseño, especializada en sillones y mobiliario de alta calidad. El proyecto está construido con tecnologías modernas y ofrece una experiencia de usuario fluida y atractiva.
+👉 **Mirala acá:** https://landing-sillones.vercel.app
 
-## ✨ Características Principales
+## Capturas
 
-- Diseño moderno y minimalista
-- Animaciones suaves y efectos de parallax
-- Catálogo de productos destacados
-- Sección de materiales y acabados
-- Diseño totalmente responsive
-- Modal de vista rápida de productos
-- Newsletter para suscripción
-- Interfaz multilenguaje (Español)
+| Inicio | Destacados |
+|---|---|
+| ![Inicio](docs/capturas/inicio.png) | ![Sillones destacados](docs/capturas/destacados.png) |
+| **Colecciones** | **Ambientes y colores** |
+| ![Colecciones](docs/capturas/colecciones.png) | ![Ambientes](docs/capturas/materiales.png) |
 
-## 🛠️ Tecnologías Utilizadas
+## ¿Qué tiene?
 
-- **Next.js** - Framework de React para producción
-- **TypeScript** - Tipado estático para JavaScript
-- **Tailwind CSS** - Framework de CSS utilitario
-- **Framer Motion** - Biblioteca de animaciones
-- **Lucide Icons** - Iconos modernos y personalizables
-- **Shadcn/ui** - Componentes de UI reutilizables
+- **Portada** con el título animado letra por letra, foto con parallax y los beneficios (envío gratis, cuotas fijas, garantía).
+- **Colección destacada**: tarjetas con foto, materiales, precio y etiquetas de *New* o *Limited*. Cada una abre una vista rápida con más detalle.
+- **Colecciones** en una tira horizontal que se arrastra con el mouse o el dedo.
+- **Ambientes**: el mismo sillón en tres estilos (Pistachio, Lunar y Martian) para cambiar entre uno y otro.
+- **Newsletter** y footer con links y redes.
 
-## 🚀 Características del Sitio
+Es una landing de muestra: no tiene carrito ni base de datos, los productos están en el código.
 
-### Página Principal
-- Hero section con efectos de parallax
-- Colección destacada de productos
-- Sección de materiales y acabados
-- Panel de información sobre la empresa
-- Newsletter para mantener informados a los clientes
-- Footer con links útiles y redes sociales
+## ¿Con qué está hecho?
 
-### Productos Destacados
-- Vista detallada de productos
-- Imágenes de alta calidad
-- Información de materiales
-- Variantes de color disponibles
-- Dimensiones del producto
-- Modal de vista rápida
+- **Next.js + React**, con **Tailwind** y componentes de **shadcn/ui**
+- **Framer Motion** para las animaciones
+- Deploy en **Vercel**
 
-## 💡 Diseño y UX
-
-El sitio está diseñado con un enfoque en:
-- Experiencia de usuario fluida
-- Animaciones sutiles y efectivas
-- Diseño responsive para todos los dispositivos
-- Tiempos de carga optimizados
-- Accesibilidad web
-- Navegación intuitiva
-
-## 🔧 Configuración del Proyecto
+## Correrla en tu compu
 
 ```bash
-# Instalar dependencias
 npm install
-
-# Ejecutar en modo desarrollo
 npm run dev
-
-# Construir para producción
-npm run build
-
-# Iniciar en modo producción
-npm start
 ```
 
-## 📁 Estructura del Proyecto
-
-```
-├── app/                  # Configuración de Next.js App Router
-├── components/          # Componentes reutilizables
-│   ├── ui/             # Componentes de UI base
-│   └── ...             # Otros componentes
-├── public/             # Archivos estáticos
-├── styles/            # Estilos globales
-└── lib/              # Utilidades y funciones helper
-```
-
-## 🌟 Funcionalidades Futuras
-
-- [ ] Integración con sistema de comercio electrónico
-- [ ] Sistema de carrito de compras
-- [ ] Página de detalles de producto
-- [ ] Sistema de búsqueda avanzada
-- [ ] Filtros de productos
-- [ ] Sistema de reseñas de productos
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
-
-## 👥 Autor
-
-- Vexo-group
-
----
-
-💼 [Ver Demo](https://landing-sillones.vercel.app)
+Y abrís http://localhost:3000.
